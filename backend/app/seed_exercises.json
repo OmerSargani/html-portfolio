@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Barbell Back Squat",
+    "primary_muscle": "quadriceps",
+    "secondary_muscles": ["glutes", "hamstrings"],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "video_url": "https://example.com/videos/squat",
+    "tips": ["Keep chest up", "Knees track over toes"]
+  },
+  {
+    "name": "Barbell Bench Press",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["triceps", "front delts"],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "video_url": "https://example.com/videos/bench",
+    "tips": ["Scapula retracted", "Firm leg drive"]
+  },
+  {
+    "name": "Conventional Deadlift",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": ["glutes", "back"],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "video_url": "https://example.com/videos/deadlift",
+    "tips": ["Neutral spine", "Bar close to shins"]
+  },
+  {
+    "name": "Pull-Up",
+    "primary_muscle": "lats",
+    "secondary_muscles": ["biceps", "upper back"],
+    "equipment": "bodyweight",
+    "difficulty": "intermediate",
+    "video_url": "https://example.com/videos/pullup",
+    "tips": ["Full range of motion", "Avoid swinging"]
+  },
+  {
+    "name": "Dumbbell Shoulder Press",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["triceps"],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "video_url": "https://example.com/videos/db-press",
+    "tips": ["Brace core", "Don’t flare elbows"]
+  }
+]
