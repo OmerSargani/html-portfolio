@@ -1,0 +1,15 @@
+INFO:     Will watch for changes in these directories: ['/workspace']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [6769] using WatchFiles
+INFO:     Started server process [6772]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:37226 - "GET / HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'web/node_modules/flatted/python/flatted.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [6772]
+INFO:     Started server process [7142]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
